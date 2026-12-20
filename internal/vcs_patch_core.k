@@ -1,4 +1,4 @@
-namespace core;
+namespace vcs_patch_core;
 
 import std;
 

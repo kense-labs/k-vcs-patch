@@ -1,7 +1,7 @@
 namespace vcs_patch;
 
 import std;
-import .internal.core;
+import .internal.vcs_patch_core;
 
 struct PatchOut {
     ok:          bool = false,
@@ -17,7 +17,7 @@ fn patch_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn apply_hunks(lines: const i64[:], offset: i64, expected_old: i64, old_cnt: i64, new_cnt: i64) -> PatchOut {
-    if !core::in_range(offset, old_cnt, lines.len) || new_cnt < 0 {
+    if !vcs_patch_core::in_range(offset, old_cnt, lines.len) || new_cnt < 0 {
         return PatchOut { ok: false, rc: 1, lines_after: lines.len };
     }
     if lines[offset] != expected_old {
