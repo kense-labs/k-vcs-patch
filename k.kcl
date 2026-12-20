@@ -1,6 +1,6 @@
 package {
     name = "vcs_patch"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0924 K 源码补丁应用 (开发与运维 / 版本控制)"

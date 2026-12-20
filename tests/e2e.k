@@ -9,5 +9,8 @@ fn main() {
     let bad = vcs_patch::apply_hunks(f[..], 1, 99, 1, 1);
     assert(!bad.ok && bad.rc == 2);
     assert(vcs_patch::patch_diagnostic(bad.rc) == "hunk_context_mismatch");
+    assert(vcs_patch::patch_diagnostic(99) == "unknown_error");
+    let e1 = vcs_patch::apply_hunks(f[..], 10, 20, 1, 1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
