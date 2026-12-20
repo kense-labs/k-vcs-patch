@@ -1,0 +1,8 @@
+{
+  "scope": "源码补丁块（hunk）应用器，校验目标偏移与旧上下文行精确匹配后再计算应用后总行数，上下文错位拒绝打补丁。",
+  "domain": "文件行数、补丁偏移、旧上下文匹配与新行数共 32 组补丁应用校验。",
+  "mutant": [
+    "    if lines[offset] != expected_old {",
+    "    if false && lines[offset] != expected_old {"
+  ]
+}
