@@ -1,6 +1,6 @@
 # k-vcs-patch
 
-K0924 · 源码补丁应用 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0924 · 源码补丁应用 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码补丁块（hunk）应用器，校验目标偏移与旧上下文行精确匹配后再计算应用后总行数，上下文错位拒绝打补丁。
 
@@ -11,7 +11,7 @@ K0924 · 源码补丁应用 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_patch;`：
 
 ```sh
-k add kense-labs/k-vcs-patch --version "^0.1.0"
+k add kense-labs/k-vcs-patch --version "^0.1.1"
 k lock
 k audit
 ```
